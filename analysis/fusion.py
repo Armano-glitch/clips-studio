@@ -712,7 +712,10 @@ def _pct(x: np.ndarray) -> np.ndarray:
     """Percentile-rank normalization to 0..1 within this video."""
     if x.size == 0:
         return x
-    order = x.argsort().argsort().astype(np.float32)
+    # Stable, so tied values (a silent stretch) rank in time order on every machine.
+    # NumPy's default sort is unstable and its AVX-512 path shuffles ties,
+    # which turned flat signal into random "peaks" on some CPUs.
+    order = x.argsort(kind="stable").argsort(kind="stable").astype(np.float32)
     return order / max(x.size - 1, 1)
 
 

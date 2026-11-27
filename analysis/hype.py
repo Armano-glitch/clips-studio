@@ -485,7 +485,7 @@ def _chatters_to_curve(times: list[tuple], duration: float) -> np.ndarray | None
     if density.max() <= 0:
         return None
     # Percentile-rank normalize (same convention as audio/visual signals).
-    order = density.argsort().argsort().astype(np.float32)
+    order = density.argsort(kind="stable").argsort(kind="stable").astype(np.float32)
     ranked = order / max(density.size - 1, 1)
     curve = np.repeat(ranked, BIN_SECONDS)[: int(duration) + 1]
     print(
