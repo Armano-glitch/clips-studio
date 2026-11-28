@@ -8,7 +8,7 @@ Faceless short-form channel: dark history and unsolved mysteries, 1 Short a day.
 |---|---|---|---|
 | TikTok | Untold Archive | @dailyuntoldarchive | https://www.tiktok.com/@dailyuntoldarchive |
 | YouTube | Untold Archive | @dailyuntoldarchive | https://www.youtube.com/@dailyuntoldarchive |
-| Instagram | Untold Archive | @dailyuntoldarchive (to create) | https://www.instagram.com/dailyuntoldarchive |
+| Instagram | On hold | | |
 
 ## Bios
 
@@ -49,6 +49,6 @@ In `branding/`:
 
 ## Publishing plan
 
-- TikTok and Instagram: automatic, through WoopSocial's free plan.
-- YouTube: uploaded by hand until the Google API audit is approved, then automatic.
+- TikTok and YouTube: automatic, through WoopSocial's free plan (2 accounts).
+- Instagram and Facebook: on hold for now.
 - Every post carries the platform's AI-generated content label.
