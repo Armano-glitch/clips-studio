@@ -1,0 +1,21 @@
+{
+  "audio": "assets/voice.mp3",
+  "words": "assets/words.json",
+  "label": "Untold Archive · File 001",
+  "output": "mary-celeste.mp4",
+  "ambience": true,
+  "segments": [
+    {"image": "assets/ship_ai.png", "start": 0.0, "end": 6.2, "mode": "cover", "zoom": "in"},
+    {"image": "assets/engraving.jpg", "start": 6.2, "end": 13.55, "mode": "fit", "zoom": "in"},
+    {"image": "assets/briggs.jpg", "start": 13.55, "end": 14.9, "mode": "fit", "zoom": "in"},
+    {"image": "assets/sarah.jpg", "start": 14.9, "end": 15.85, "mode": "fit", "zoom": "in"},
+    {"image": "assets/sophia.jpg", "start": 15.85, "end": 17.3, "mode": "fit", "zoom": "in"},
+    {"image": ["assets/briggs.jpg", "assets/sarah.jpg", "assets/sophia.jpg"], "start": 17.3, "end": 19.5, "zoom": "out"},
+    {"image": "assets/ship_ai.png", "start": 19.5, "end": 22.0, "mode": "cover", "zoom": "out", "focus": [0.5, 0.8]},
+    {"image": "assets/nyt.png", "start": 22.0, "end": 25.9, "mode": "fit", "zoom": "in"},
+    {"image": "assets/engraving.jpg", "start": 25.9, "end": 32.1, "mode": "cover", "zoom": "in", "focus": [0.55, 0.6]},
+    {"image": "assets/ship_ai.png", "start": 32.1, "end": 37.85, "mode": "cover", "zoom": "out", "focus": [0.5, 0.3]},
+    {"image": ["assets/briggs.jpg", "assets/sarah.jpg", "assets/sophia.jpg"], "start": 37.85, "end": 40.6, "zoom": "in"},
+    {"image": "assets/archive-file.png", "start": 40.6, "end": 42.8, "mode": "fit", "zoom": "in"}
+  ]
+}
