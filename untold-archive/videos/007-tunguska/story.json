@@ -1,0 +1,82 @@
+{
+ "label": "Untold Archive · File 007",
+ "output": "tunguska.mp4",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "paragraphs": [
+  {
+   "text": "On the morning of June 30th, 1908, something exploded over Siberia.",
+   "image": "assets/img04.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "text": "The blast flattened around eighty million trees, across more than two thousand square kilometres.",
+   "image": "assets/img01.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "text": "A man sixty kilometres away was thrown from his chair. Windows shattered even further away.",
+   "image": "assets/img03.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "It was hundreds of times more powerful than the bomb dropped on Hiroshima.",
+   "image": "assets/img02.jpg",
+   "mode": "cover",
+   "zoom": "out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "text": "But when scientists finally reached the site, almost twenty years later... there was no crater.",
+   "image": "assets/img05.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "Most scientists believe a space rock exploded in the air. But no large piece of it has ever been found.",
+   "image": "assets/img06.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "So what really hit Tunguska?",
+   "image": "assets/img01.jpg",
+   "mode": "cover",
+   "zoom": "out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "post": {
+  "youtube_title": "The Explosion That Flattened 80 Million Trees 🕯️ #shorts",
+  "caption": "In 1908, something exploded over Siberia and flattened 80 million trees. But there was no crater. What hit Tunguska? 🕯️\n\n#history #mystery #tunguska #siberia #unsolvedmysteries #darkhistory",
+  "description": "The Tunguska event: on 30 June 1908, an explosion over Siberia flattened around 80 million trees across more than 2,000 square kilometres. Leonid Kulik's 1927 expedition found no impact crater.\n\nSources: NASA Earth Observatory; Russian Academy of Sciences. Images: public domain, via Wikimedia Commons.\n\nFollow for a new untold story every day.\n\n#history #mystery #unsolved #darkhistory #shorts",
+  "tags": [
+   "tunguska",
+   "tunguska event",
+   "siberia 1908",
+   "asteroid",
+   "untold archive",
+   "history",
+   "unsolved mysteries",
+   "dark history",
+   "history facts"
+  ]
+ }
+}

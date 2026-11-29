@@ -1,0 +1,93 @@
+{
+ "label": "Untold Archive · File 003",
+ "output": "voynich.mp4",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "paragraphs": [
+  {
+   "text": "This book is around six hundred years old... and no one on Earth can read it.",
+   "image": "assets/img04.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "text": "It's called the Voynich manuscript.",
+   "image": "assets/img08.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "About two hundred and forty pages, written in a script that matches no known language.",
+   "image": "assets/img05.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "text": "It's full of drawings of plants that don't seem to exist.",
+   "image": "assets/img01.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "Strange star charts. And pools of bathing figures connected by tubes.",
+   "image": "assets/img02.jpg",
+   "mode": "fit",
+   "zoom": "out"
+  },
+  {
+   "text": "Scientists have dated its pages to the early fourteen hundreds.",
+   "image": "assets/img06.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "Some of the best codebreakers of the twentieth century tried to crack it. Every one of them failed.",
+   "image": "assets/img07.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "Is it a lost language? A secret code? Or an elaborate hoax?",
+   "image": "assets/img03.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "text": "What do you think it says?",
+   "image": "assets/img04.jpg",
+   "mode": "cover",
+   "zoom": "out",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  }
+ ],
+ "post": {
+  "youtube_title": "The 600-Year-Old Book Nobody Can Read 🕯️ #shorts",
+  "caption": "The Voynich manuscript is around 600 years old, and no one has ever been able to read it. What do you think it says? 🕯️\n\n#history #mystery #voynichmanuscript #unsolvedmysteries #darkhistory",
+  "description": "The Voynich manuscript: roughly 240 pages in an unknown script, full of unidentified plants and strange diagrams. Its vellum has been carbon-dated to the early 1400s, and no one has ever deciphered it.\n\nSources: Beinecke Rare Book & Manuscript Library, Yale University (MS 408). Images: public domain, via Wikimedia Commons.\n\nFollow for a new untold story every day.\n\n#history #mystery #unsolved #darkhistory #shorts",
+  "tags": [
+   "voynich manuscript",
+   "unsolved code",
+   "mystery book",
+   "untold archive",
+   "history",
+   "unsolved mysteries",
+   "dark history",
+   "history facts"
+  ]
+ }
+}

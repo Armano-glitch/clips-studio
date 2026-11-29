@@ -1,3 +1,4 @@
 # Rendered videos are large; keep them out of git
 videos/**/*.mp4
 voice-samples/
+videos/**/voice.wav

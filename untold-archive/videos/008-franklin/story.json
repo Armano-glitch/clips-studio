@@ -1,0 +1,88 @@
+{
+ "label": "Untold Archive · File 008",
+ "output": "franklin.mp4",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "paragraphs": [
+  {
+   "text": "In 1845, two of the most advanced ships in the world sailed into the Arctic... with one hundred and twenty-nine men on board.",
+   "image": "assets/img01.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "text": "Sir John Franklin was searching for the Northwest Passage.",
+   "image": "assets/img03.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "Whalers spotted the ships that summer. Then... nothing.",
+   "image": "assets/img02.jpg",
+   "mode": "cover",
+   "zoom": "out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "text": "Years later, searchers found a note, hidden under a pile of stones.",
+   "image": "assets/img05.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "Franklin was dead. The ships were trapped in ice. And the survivors were walking south.",
+   "image": "assets/img04.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "Not one of them made it home.",
+   "image": "assets/img06.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "The wrecks were only found in 2014 and 2016, at the bottom of the Arctic sea.",
+   "image": "assets/img01.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "text": "What really destroyed the Franklin expedition?",
+   "image": "assets/img02.jpg",
+   "mode": "cover",
+   "zoom": "out",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "post": {
+  "youtube_title": "129 Men Sailed Into the Arctic. None Came Back 🕯️ #shorts",
+  "caption": "In 1845, Sir John Franklin sailed into the Arctic with 129 men. None of them came home. What went wrong? 🕯️\n\n#history #mystery #franklinexpedition #arctic #unsolvedmysteries #darkhistory",
+  "description": "In 1845, HMS Erebus and HMS Terror sailed to find the Northwest Passage. A note found in 1859 recorded Franklin's death in 1847 and the ships' abandonment in 1848. No one survived. The wrecks were found in 2014 and 2016.\n\nSources: Parks Canada; Royal Museums Greenwich. Images: public domain / CC0, via Wikimedia Commons.\n\nFollow for a new untold story every day.\n\n#history #mystery #unsolved #darkhistory #shorts",
+  "tags": [
+   "franklin expedition",
+   "hms erebus",
+   "hms terror",
+   "northwest passage",
+   "untold archive",
+   "history",
+   "unsolved mysteries",
+   "dark history",
+   "history facts"
+  ]
+ }
+}

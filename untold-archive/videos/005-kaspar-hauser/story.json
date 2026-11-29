@@ -1,0 +1,79 @@
+{
+ "label": "Untold Archive · File 005",
+ "output": "kaspar-hauser.mp4",
+ "voice": "bm_george",
+ "speed": 0.92,
+ "paragraphs": [
+  {
+   "text": "In 1828, a teenage boy appeared in the streets of Nuremberg... holding a letter, and barely able to speak.",
+   "image": "assets/img01.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "His name was Kaspar Hauser.",
+   "image": "assets/img03.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "He later said he'd spent his whole life locked in a dark cell, with only bread and water.",
+   "image": "assets/img04.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "And he never once saw the face of the man who kept him there.",
+   "image": "assets/img04.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "text": "Rumours spread that he was a lost prince, hidden away as a baby.",
+   "image": "assets/img05.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "Five years later, he staggered home with a stab wound to the chest. He said a stranger had lured him into a park.",
+   "image": "assets/img06.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "Three days later, he was dead.",
+   "image": "assets/img07.jpg",
+   "mode": "fit",
+   "zoom": "out"
+  },
+  {
+   "text": "Who was Kaspar Hauser? And who wanted him gone?",
+   "image": "assets/img03.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  }
+ ],
+ "post": {
+  "youtube_title": "The Boy Who Came Out of Nowhere 🕯️ #shorts",
+  "caption": "In 1828, a boy appeared in Nuremberg who said he'd spent his whole life in a dark cell. Five years later, he was stabbed. Who was Kaspar Hauser? 🕯️\n\n#history #mystery #kasparhauser #unsolvedmysteries #darkhistory",
+  "description": "Kaspar Hauser appeared in Nuremberg in 1828, claiming he had been kept alone in a dark cell all his life. Rumoured to be a lost prince of Baden, he died of a stab wound in Ansbach in December 1833.\n\nSources: Anselm von Feuerbach's 1832 account; contemporary Ansbach reports. Images: public domain, via Wikimedia Commons.\n\nFollow for a new untold story every day.\n\n#history #mystery #unsolved #darkhistory #shorts",
+  "tags": [
+   "kaspar hauser",
+   "nuremberg",
+   "lost prince",
+   "untold archive",
+   "history",
+   "unsolved mysteries",
+   "dark history",
+   "history facts"
+  ]
+ }
+}
