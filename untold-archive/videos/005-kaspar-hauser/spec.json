@@ -1,0 +1,81 @@
+{
+ "audio": "voice.wav",
+ "words": "words.json",
+ "label": "Untold Archive \u00b7 File 005",
+ "output": "kaspar-hauser.mp4",
+ "ambience": true,
+ "segments": [
+  {
+   "image": "assets/img01.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "start": 0.0,
+   "end": 10.06
+  },
+  {
+   "image": "assets/img05.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 10.06,
+   "end": 12.793
+  },
+  {
+   "image": "assets/img05.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "start": 12.793,
+   "end": 19.003
+  },
+  {
+   "image": "assets/img02.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 19.003,
+   "end": 22.93
+  },
+  {
+   "image": "assets/img03.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 22.93,
+   "end": 27.498
+  },
+  {
+   "image": "assets/img03.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "start": 27.498,
+   "end": 35.57
+  },
+  {
+   "image": "assets/img05.jpg",
+   "mode": "fit",
+   "zoom": "out",
+   "start": 35.57,
+   "end": 38.218
+  },
+  {
+   "image": "assets/img03.jpg",
+   "mode": "cover",
+   "zoom": "out",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "start": 38.218,
+   "end": 42.969
+  }
+ ]
+}

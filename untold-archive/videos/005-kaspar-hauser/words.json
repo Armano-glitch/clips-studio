@@ -1,0 +1,646 @@
+{
+ "words": [
+  {
+   "text": "In",
+   "type": "word",
+   "start": 0.279,
+   "end": 0.558
+  },
+  {
+   "text": "1828,",
+   "type": "word",
+   "start": 0.582,
+   "end": 2.32
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 2.472,
+   "end": 2.75
+  },
+  {
+   "text": "teenage",
+   "type": "word",
+   "start": 2.775,
+   "end": 3.268
+  },
+  {
+   "text": "boy",
+   "type": "word",
+   "start": 3.311,
+   "end": 3.59
+  },
+  {
+   "text": "appeared",
+   "type": "word",
+   "start": 3.614,
+   "end": 4.323
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 4.384,
+   "end": 4.663
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 4.687,
+   "end": 4.966
+  },
+  {
+   "text": "streets",
+   "type": "word",
+   "start": 4.991,
+   "end": 5.27
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 5.294,
+   "end": 5.573
+  },
+  {
+   "text": "Nuremberg...",
+   "type": "word",
+   "start": 5.597,
+   "end": 6.477
+  },
+  {
+   "text": "holding",
+   "type": "word",
+   "start": 6.97,
+   "end": 7.351
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 7.384,
+   "end": 7.599
+  },
+  {
+   "text": "letter,",
+   "type": "word",
+   "start": 7.618,
+   "end": 8.131
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 8.176,
+   "end": 8.391
+  },
+  {
+   "text": "barely",
+   "type": "word",
+   "start": 8.41,
+   "end": 8.956
+  },
+  {
+   "text": "able",
+   "type": "word",
+   "start": 9.004,
+   "end": 9.219
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 9.238,
+   "end": 9.453
+  },
+  {
+   "text": "speak.",
+   "type": "word",
+   "start": 9.472,
+   "end": 9.687
+  },
+  {
+   "text": "His",
+   "type": "word",
+   "start": 10.331,
+   "end": 10.633
+  },
+  {
+   "text": "name",
+   "type": "word",
+   "start": 10.659,
+   "end": 10.961
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 10.987,
+   "end": 11.289
+  },
+  {
+   "text": "Kaspar",
+   "type": "word",
+   "start": 11.316,
+   "end": 11.85
+  },
+  {
+   "text": "Hauser.",
+   "type": "word",
+   "start": 11.896,
+   "end": 12.43
+  },
+  {
+   "text": "He",
+   "type": "word",
+   "start": 13.083,
+   "end": 13.32
+  },
+  {
+   "text": "later",
+   "type": "word",
+   "start": 13.34,
+   "end": 13.759
+  },
+  {
+   "text": "said",
+   "type": "word",
+   "start": 13.795,
+   "end": 14.032
+  },
+  {
+   "text": "he'd",
+   "type": "word",
+   "start": 14.053,
+   "end": 14.289
+  },
+  {
+   "text": "spent",
+   "type": "word",
+   "start": 14.31,
+   "end": 14.547
+  },
+  {
+   "text": "his",
+   "type": "word",
+   "start": 14.567,
+   "end": 14.804
+  },
+  {
+   "text": "whole",
+   "type": "word",
+   "start": 14.825,
+   "end": 15.061
+  },
+  {
+   "text": "life",
+   "type": "word",
+   "start": 15.082,
+   "end": 15.319
+  },
+  {
+   "text": "locked",
+   "type": "word",
+   "start": 15.339,
+   "end": 15.758
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 15.794,
+   "end": 16.031
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 16.052,
+   "end": 16.288
+  },
+  {
+   "text": "dark",
+   "type": "word",
+   "start": 16.309,
+   "end": 16.546
+  },
+  {
+   "text": "cell,",
+   "type": "word",
+   "start": 16.566,
+   "end": 16.949
+  },
+  {
+   "text": "with",
+   "type": "word",
+   "start": 16.982,
+   "end": 17.219
+  },
+  {
+   "text": "only",
+   "type": "word",
+   "start": 17.239,
+   "end": 17.658
+  },
+  {
+   "text": "bread",
+   "type": "word",
+   "start": 17.694,
+   "end": 17.931
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 17.952,
+   "end": 18.188
+  },
+  {
+   "text": "water.",
+   "type": "word",
+   "start": 18.209,
+   "end": 18.628
+  },
+  {
+   "text": "And",
+   "type": "word",
+   "start": 19.269,
+   "end": 19.477
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 19.495,
+   "end": 19.702
+  },
+  {
+   "text": "never",
+   "type": "word",
+   "start": 19.72,
+   "end": 20.086
+  },
+  {
+   "text": "once",
+   "type": "word",
+   "start": 20.118,
+   "end": 20.325
+  },
+  {
+   "text": "saw",
+   "type": "word",
+   "start": 20.343,
+   "end": 20.55
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 20.568,
+   "end": 20.775
+  },
+  {
+   "text": "face",
+   "type": "word",
+   "start": 20.793,
+   "end": 21.0
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 21.018,
+   "end": 21.226
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 21.244,
+   "end": 21.451
+  },
+  {
+   "text": "man",
+   "type": "word",
+   "start": 21.469,
+   "end": 21.676
+  },
+  {
+   "text": "who",
+   "type": "word",
+   "start": 21.694,
+   "end": 21.901
+  },
+  {
+   "text": "kept",
+   "type": "word",
+   "start": 21.919,
+   "end": 22.126
+  },
+  {
+   "text": "him",
+   "type": "word",
+   "start": 22.144,
+   "end": 22.351
+  },
+  {
+   "text": "there.",
+   "type": "word",
+   "start": 22.369,
+   "end": 22.576
+  },
+  {
+   "text": "Rumours",
+   "type": "word",
+   "start": 23.197,
+   "end": 23.582
+  },
+  {
+   "text": "spread",
+   "type": "word",
+   "start": 23.616,
+   "end": 23.834
+  },
+  {
+   "text": "that",
+   "type": "word",
+   "start": 23.853,
+   "end": 24.07
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 24.089,
+   "end": 24.307
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 24.326,
+   "end": 24.544
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 24.563,
+   "end": 24.781
+  },
+  {
+   "text": "lost",
+   "type": "word",
+   "start": 24.8,
+   "end": 25.017
+  },
+  {
+   "text": "prince,",
+   "type": "word",
+   "start": 25.036,
+   "end": 25.388
+  },
+  {
+   "text": "hidden",
+   "type": "word",
+   "start": 25.419,
+   "end": 25.804
+  },
+  {
+   "text": "away",
+   "type": "word",
+   "start": 25.838,
+   "end": 26.223
+  },
+  {
+   "text": "as",
+   "type": "word",
+   "start": 26.256,
+   "end": 26.474
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 26.493,
+   "end": 26.711
+  },
+  {
+   "text": "baby.",
+   "type": "word",
+   "start": 26.73,
+   "end": 27.115
+  },
+  {
+   "text": "Five",
+   "type": "word",
+   "start": 27.789,
+   "end": 28.025
+  },
+  {
+   "text": "years",
+   "type": "word",
+   "start": 28.045,
+   "end": 28.281
+  },
+  {
+   "text": "later,",
+   "type": "word",
+   "start": 28.302,
+   "end": 28.865
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 28.914,
+   "end": 29.15
+  },
+  {
+   "text": "staggered",
+   "type": "word",
+   "start": 29.17,
+   "end": 29.77
+  },
+  {
+   "text": "home",
+   "type": "word",
+   "start": 29.822,
+   "end": 30.058
+  },
+  {
+   "text": "with",
+   "type": "word",
+   "start": 30.078,
+   "end": 30.314
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 30.335,
+   "end": 30.571
+  },
+  {
+   "text": "stab",
+   "type": "word",
+   "start": 30.591,
+   "end": 30.827
+  },
+  {
+   "text": "wound",
+   "type": "word",
+   "start": 30.848,
+   "end": 31.084
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 31.105,
+   "end": 31.341
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 31.361,
+   "end": 31.597
+  },
+  {
+   "text": "chest.",
+   "type": "word",
+   "start": 31.618,
+   "end": 31.854
+  },
+  {
+   "text": "He",
+   "type": "word",
+   "start": 32.262,
+   "end": 32.483
+  },
+  {
+   "text": "said",
+   "type": "word",
+   "start": 32.502,
+   "end": 32.723
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 32.742,
+   "end": 32.962
+  },
+  {
+   "text": "stranger",
+   "type": "word",
+   "start": 32.982,
+   "end": 33.372
+  },
+  {
+   "text": "had",
+   "type": "word",
+   "start": 33.406,
+   "end": 33.626
+  },
+  {
+   "text": "lured",
+   "type": "word",
+   "start": 33.646,
+   "end": 34.036
+  },
+  {
+   "text": "him",
+   "type": "word",
+   "start": 34.07,
+   "end": 34.29
+  },
+  {
+   "text": "into",
+   "type": "word",
+   "start": 34.31,
+   "end": 34.7
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 34.734,
+   "end": 34.954
+  },
+  {
+   "text": "park.",
+   "type": "word",
+   "start": 34.974,
+   "end": 35.194
+  },
+  {
+   "text": "Three",
+   "type": "word",
+   "start": 35.845,
+   "end": 36.096
+  },
+  {
+   "text": "days",
+   "type": "word",
+   "start": 36.118,
+   "end": 36.369
+  },
+  {
+   "text": "later,",
+   "type": "word",
+   "start": 36.391,
+   "end": 36.99
+  },
+  {
+   "text": "he",
+   "type": "word",
+   "start": 37.042,
+   "end": 37.293
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 37.315,
+   "end": 37.566
+  },
+  {
+   "text": "dead.",
+   "type": "word",
+   "start": 37.588,
+   "end": 37.839
+  },
+  {
+   "text": "Who",
+   "type": "word",
+   "start": 38.493,
+   "end": 38.764
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 38.788,
+   "end": 39.06
+  },
+  {
+   "text": "Kaspar",
+   "type": "word",
+   "start": 39.083,
+   "end": 39.564
+  },
+  {
+   "text": "Hauser?",
+   "type": "word",
+   "start": 39.605,
+   "end": 40.086
+  },
+  {
+   "text": "And",
+   "type": "word",
+   "start": 40.483,
+   "end": 40.699
+  },
+  {
+   "text": "who",
+   "type": "word",
+   "start": 40.717,
+   "end": 40.933
+  },
+  {
+   "text": "wanted",
+   "type": "word",
+   "start": 40.951,
+   "end": 41.332
+  },
+  {
+   "text": "him",
+   "type": "word",
+   "start": 41.366,
+   "end": 41.581
+  },
+  {
+   "text": "gone?",
+   "type": "word",
+   "start": 41.6,
+   "end": 41.815
+  }
+ ]
+}

@@ -7,46 +7,54 @@
   {
    "text": "In 1828, a teenage boy appeared in the streets of Nuremberg... holding a letter, and barely able to speak.",
    "image": "assets/img01.jpg",
-   "mode": "fit",
-   "zoom": "in"
-  },
-  {
-   "text": "His name was Kaspar Hauser.",
-   "image": "assets/img03.jpg",
-   "mode": "fit",
-   "zoom": "in"
-  },
-  {
-   "text": "He later said he'd spent his whole life locked in a dark cell, with only bread and water.",
-   "image": "assets/img04.jpg",
-   "mode": "fit",
-   "zoom": "in"
-  },
-  {
-   "text": "And he never once saw the face of the man who kept him there.",
-   "image": "assets/img04.jpg",
    "mode": "cover",
    "zoom": "in",
    "focus": [
-    0.5,
-    0.3
+    0.55,
+    0.5
    ]
   },
   {
-   "text": "Rumours spread that he was a lost prince, hidden away as a baby.",
+   "text": "His name was Kaspar Hauser.",
    "image": "assets/img05.jpg",
    "mode": "fit",
    "zoom": "in"
   },
   {
-   "text": "Five years later, he staggered home with a stab wound to the chest. He said a stranger had lured him into a park.",
-   "image": "assets/img06.jpg",
+   "text": "He later said he'd spent his whole life locked in a dark cell, with only bread and water.",
+   "image": "assets/img05.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.2
+   ]
+  },
+  {
+   "text": "And he never once saw the face of the man who kept him there.",
+   "image": "assets/img02.jpg",
    "mode": "fit",
    "zoom": "in"
   },
   {
+   "text": "Rumours spread that he was a lost prince, hidden away as a baby.",
+   "image": "assets/img03.jpg",
+   "mode": "fit",
+   "zoom": "in"
+  },
+  {
+   "text": "Five years later, he staggered home with a stab wound to the chest. He said a stranger had lured him into a park.",
+   "image": "assets/img03.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
    "text": "Three days later, he was dead.",
-   "image": "assets/img07.jpg",
+   "image": "assets/img05.jpg",
    "mode": "fit",
    "zoom": "out"
   },
@@ -54,10 +62,10 @@
    "text": "Who was Kaspar Hauser? And who wanted him gone?",
    "image": "assets/img03.jpg",
    "mode": "cover",
-   "zoom": "in",
+   "zoom": "out",
    "focus": [
     0.5,
-    0.3
+    0.4
    ]
   }
  ],

@@ -9,7 +9,7 @@ YouTube posts retry hourly (up to 3 times) if the free plan's shared allowance i
 | 002 | Mon 30 Nov | Roanoke | 200643330608988160 |
 | 003 | Tue 1 Dec | The Voynich manuscript | 200643345561681920 |
 | 004 | Wed 2 Dec | The dancing plague of 1518 | 200643363806904320 |
-| 005 | Thu 3 Dec | Kaspar Hauser | (waiting for images) |
+| 005 | Thu 3 Dec | Kaspar Hauser | 200661388811567104 |
 | 006 | Fri 4 Dec | The Princes in the Tower | 200643383511744512 |
 | 007 | Sat 5 Dec | Tunguska | 200643393909424128 |
 | 008 | Sun 6 Dec | The Franklin expedition | 200643407570272256 |
