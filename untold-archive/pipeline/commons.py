@@ -97,12 +97,16 @@ def fetch(dest, titles):
         if ext not in (".jpg", ".jpeg", ".png"):
             ext = ".jpg"
         name = f"img{n:02d}{ext}"
-        (dest / name).write_bytes(_get(None, binary=True, url=i["url"]))
+        if not (dest / name).exists():
+            try:
+                (dest / name).write_bytes(_get(None, binary=True, url=i["url"]))
+            except OSError:
+                print(f"failed: {t}")
+                continue
+            print(f"saved {name}  {t}")
+            time.sleep(6)
         credits.append(f"{name}: {t} | {i['artist']} | {i['license']} | {i['page']}")
-        print(f"saved {name}  {t}")
-        time.sleep(6)
-    with open(dest / "CREDITS.txt", "a") as f:
-        f.write("\n".join(credits) + "\n")
+    (dest / "CREDITS.txt").write_text("\n".join(credits) + "\n")
 
 
 if __name__ == "__main__":

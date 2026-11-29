@@ -47,10 +47,24 @@ def _voiced_bounds(audio, sr):
     return idx[0] / sr, idx[-1] / sr
 
 
+def _syllables(word):
+    """Rough spoken length of a word, in syllables (numbers count as spoken)."""
+    w = word.lower()
+    n = 0.0
+    for num in re.findall(r"\d+", w):
+        n += 2.0 * len(num) - (1 if len(num) == 4 else 0)  # 1590 -> fifteen ninety
+    letters = re.sub(r"[^a-z]", "", w)
+    if letters:
+        n += max(1, len(re.findall(r"[aeiouy]+", letters)) - (1 if letters.endswith("e") and len(letters) > 3 else 0))
+    if re.search(r"[,;:]$|\.\.\.$", word):
+        n += 0.8  # short pause after a comma or ellipsis
+    return n + 0.3
+
+
 def _word_times(sentence, t0, t1):
     """Spread a sentence's words over its audible span, weighted by length."""
     words = sentence.split()
-    weights = [len(re.sub(r"[^\w]", "", w)) + 2 for w in words]
+    weights = [_syllables(w) for w in words]
     total = sum(weights)
     out, t = [], t0
     for w, wt in zip(words, weights):
@@ -65,7 +79,7 @@ def main(story_path):
     folder = story_path.parent
     story = json.loads(story_path.read_text())
     voice = story.get("voice", "bm_george")
-    speed = story.get("speed", 0.92)
+    speed = story.get("speed", 1.0)
     lang = "en-gb" if voice.startswith("b") else "en-us"
     kokoro = Kokoro(str(MODELS / "kokoro-v1.0.onnx"), str(MODELS / "voices-v1.0.bin"))
 

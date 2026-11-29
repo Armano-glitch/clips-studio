@@ -1,0 +1,85 @@
+{
+ "audio": "voice.wav",
+ "words": "words.json",
+ "label": "Untold Archive \u00b7 File 004",
+ "output": "dancing-plague.mp4",
+ "ambience": true,
+ "segments": [
+  {
+   "image": "assets/img02.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "start": 0.0,
+   "end": 8.311
+  },
+  {
+   "image": "assets/img01.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 8.311,
+   "end": 12.806
+  },
+  {
+   "image": "assets/img01.jpg",
+   "mode": "cover",
+   "zoom": "out",
+   "focus": [
+    0.2,
+    0.6
+   ],
+   "start": 12.806,
+   "end": 18.298
+  },
+  {
+   "image": "assets/img04.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 18.298,
+   "end": 26.313
+  },
+  {
+   "image": "assets/img02.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.7
+   ],
+   "start": 26.313,
+   "end": 32.231
+  },
+  {
+   "image": "assets/img03.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 32.231,
+   "end": 38.825
+  },
+  {
+   "image": "assets/img04.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "start": 38.825,
+   "end": 43.704
+  },
+  {
+   "image": "assets/img01.jpg",
+   "mode": "cover",
+   "zoom": "out",
+   "focus": [
+    0.25,
+    0.5
+   ],
+   "start": 43.704,
+   "end": 48.215
+  }
+ ]
+}

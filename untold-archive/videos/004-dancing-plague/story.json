@@ -2,7 +2,7 @@
  "label": "Untold Archive · File 004",
  "output": "dancing-plague.mp4",
  "voice": "bm_george",
- "speed": 0.92,
+ "speed": 1.0,
  "paragraphs": [
   {
    "text": "In July 1518, a woman stepped into a street in Strasbourg... and started to dance.",
@@ -26,8 +26,8 @@
    "mode": "cover",
    "zoom": "out",
    "focus": [
-    0.5,
-    0.55
+    0.2,
+    0.6
    ]
   },
   {
@@ -59,7 +59,7 @@
    "zoom": "in",
    "focus": [
     0.5,
-    0.35
+    0.6
    ]
   },
   {
@@ -68,8 +68,8 @@
    "mode": "cover",
    "zoom": "out",
    "focus": [
-    0.5,
-    0.45
+    0.25,
+    0.5
    ]
   }
  ],

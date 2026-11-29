@@ -1,0 +1,4 @@
+img01.jpg: File:Danse Saint Guy 1518 Charles Spindler.jpg | Charles Spindler | Public domain | https://commons.wikimedia.org/wiki/File:Danse_Saint_Guy_1518_Charles_Spindler.jpg
+img02.jpg: File:Danse Saint-Guy 1518 Charles Spindler détail.jpg | Charles Spindler | Public domain | https://commons.wikimedia.org/wiki/File:Danse_Saint-Guy_1518_Charles_Spindler_d%C3%A9tail.jpg
+img03.jpg: File:Interdiction danse Strasbourg Sebastien Brant 1518.jpg | Sébastien Brant (1458-1521) | Public domain | https://commons.wikimedia.org/wiki/File:Interdiction_danse_Strasbourg_Sebastien_Brant_1518.jpg
+img04.jpg: File:Epileptics Walking to the Left from Pilgrimage of the Epileptics to the Church at Molenbeeck MET DP825760.jpg | After Pieter Bruegel the Elder | CC0 | https://commons.wikimedia.org/wiki/File:Epileptics_Walking_to_the_Left_from_Pilgrimage_of_the_Epileptics_to_the_Church_at_Molenbeeck_MET_DP825760.jpg

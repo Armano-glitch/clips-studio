@@ -25,10 +25,10 @@ STORIES = {
         "paragraphs": [
             P("In 1590, a man returned to his colony in America... and found it completely empty.", "img01.jpg", "cover", "in", [0.5, 0.5]),
             P("John White had left more than a hundred settlers on Roanoke Island.", "img02.jpg"),
-            P("Among them was his granddaughter, Virginia Dare. The first English child born in the Americas.", "img07.jpg"),
+            P("Among them was his granddaughter, Virginia Dare. The first English child born in the Americas.", "img07.jpg", "cover", "in", [0.25, 0.5]),
             P("War with Spain kept him away for three years.", "img05.jpg", zoom="out"),
             P("When he finally returned, the houses had been taken down. No bodies. No graves.", "img03.jpg"),
-            P("Just one word, carved into a wooden post. Croatoan.", "img01.jpg", "cover", "in", [0.5, 0.45]),
+            P("Just one word, carved into a wooden post. Croatoan.", "img01.jpg", "cover", "in", [0.12, 0.5]),
             P("The settlers had promised to carve a cross if they ever left in danger. There was no cross.", "img06.jpg"),
             P("A storm stopped White from searching any further. He never saw any of them again.", "img04.jpg", zoom="out"),
             P("So where did they go?", "img01.jpg", "cover", "out", [0.5, 0.5]),
@@ -166,7 +166,7 @@ def main():
             "label": f"Untold Archive · File {n:03d}",
             "output": s["output"],
             "voice": "bm_george",
-            "speed": 0.92,
+            "speed": 1.0,
             "paragraphs": s["paragraphs"],
             "post": post,
         }

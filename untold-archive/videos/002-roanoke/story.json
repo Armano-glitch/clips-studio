@@ -2,7 +2,7 @@
  "label": "Untold Archive · File 002",
  "output": "roanoke.mp4",
  "voice": "bm_george",
- "speed": 0.92,
+ "speed": 1.0,
  "paragraphs": [
   {
    "text": "In 1590, a man returned to his colony in America... and found it completely empty.",
@@ -23,8 +23,12 @@
   {
    "text": "Among them was his granddaughter, Virginia Dare. The first English child born in the Americas.",
    "image": "assets/img07.jpg",
-   "mode": "fit",
-   "zoom": "in"
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.25,
+    0.5
+   ]
   },
   {
    "text": "War with Spain kept him away for three years.",
@@ -44,8 +48,8 @@
    "mode": "cover",
    "zoom": "in",
    "focus": [
-    0.5,
-    0.45
+    0.12,
+    0.5
    ]
   },
   {
