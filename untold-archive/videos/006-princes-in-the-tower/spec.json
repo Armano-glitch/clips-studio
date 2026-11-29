@@ -1,0 +1,85 @@
+{
+ "audio": "voice.wav",
+ "words": "words.json",
+ "label": "Untold Archive \u00b7 File 006",
+ "output": "princes-in-the-tower.mp4",
+ "ambience": true,
+ "segments": [
+  {
+   "image": "assets/img01.png",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "start": 0.0,
+   "end": 8.247
+  },
+  {
+   "image": "assets/img03.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 8.247,
+   "end": 14.378
+  },
+  {
+   "image": "assets/img05.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 14.378,
+   "end": 18.199
+  },
+  {
+   "image": "assets/img05.jpg",
+   "mode": "cover",
+   "zoom": "out",
+   "focus": [
+    0.8,
+    0.45
+   ],
+   "start": 18.199,
+   "end": 25.412
+  },
+  {
+   "image": "assets/img02.jpg",
+   "mode": "fit",
+   "zoom": "out",
+   "start": 25.412,
+   "end": 30.028
+  },
+  {
+   "image": "assets/img01.png",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.95
+   ],
+   "start": 30.028,
+   "end": 37.582
+  },
+  {
+   "image": "assets/img06.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "start": 37.582,
+   "end": 41.147
+  },
+  {
+   "image": "assets/img01.png",
+   "mode": "cover",
+   "zoom": "out",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "start": 41.147,
+   "end": 45.487
+  }
+ ]
+}

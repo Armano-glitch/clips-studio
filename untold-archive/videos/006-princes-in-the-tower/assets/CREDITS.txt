@@ -1,0 +1,5 @@
+img01.png: File:The Princes in the Tower by John Everett Millais (1878).png | John Everett Millais | Public domain | https://commons.wikimedia.org/wiki/File:The_Princes_in_the_Tower_by_John_Everett_Millais_(1878).png
+img02.jpg: File:Les Enfants d'Édouard - Paul Delaroche - MBA Lyon 2014.jpg | Paul Delaroche | Public domain | https://commons.wikimedia.org/wiki/File:Les_Enfants_d%27%C3%89douard_-_Paul_Delaroche_-_MBA_Lyon_2014.jpg
+img03.jpg: File:King Edward V from NPG.jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:King_Edward_V_from_NPG.jpg
+img05.jpg: File:David Scott - King Richard III with the Sons of Edward IV - 81.796A-B - Indianapolis Museum of Art.jpg | David Scott | Public domain | https://commons.wikimedia.org/wiki/File:David_Scott_-_King_Richard_III_with_the_Sons_of_Edward_IV_-_81.796A-B_-_Indianapolis_Museum_of_Art.jpg
+img06.jpg: File:Paul Delaroche - The Death of the Sons of King Edward in the Tower - WGA6265.jpg | Paul Delaroche | Public domain | https://commons.wikimedia.org/wiki/File:Paul_Delaroche_-_The_Death_of_the_Sons_of_King_Edward_in_the_Tower_-_WGA6265.jpg

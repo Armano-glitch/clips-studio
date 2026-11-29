@@ -1,0 +1,634 @@
+{
+ "words": [
+  {
+   "text": "In",
+   "type": "word",
+   "start": 0.278,
+   "end": 0.531
+  },
+  {
+   "text": "1483,",
+   "type": "word",
+   "start": 0.553,
+   "end": 2.131
+  },
+  {
+   "text": "two",
+   "type": "word",
+   "start": 2.268,
+   "end": 2.521
+  },
+  {
+   "text": "young",
+   "type": "word",
+   "start": 2.543,
+   "end": 2.796
+  },
+  {
+   "text": "princes",
+   "type": "word",
+   "start": 2.818,
+   "end": 3.266
+  },
+  {
+   "text": "were",
+   "type": "word",
+   "start": 3.305,
+   "end": 3.558
+  },
+  {
+   "text": "taken",
+   "type": "word",
+   "start": 3.58,
+   "end": 4.028
+  },
+  {
+   "text": "into",
+   "type": "word",
+   "start": 4.067,
+   "end": 4.515
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 4.554,
+   "end": 4.807
+  },
+  {
+   "text": "Tower",
+   "type": "word",
+   "start": 4.829,
+   "end": 5.277
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 5.316,
+   "end": 5.57
+  },
+  {
+   "text": "London...",
+   "type": "word",
+   "start": 5.592,
+   "end": 6.195
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 6.656,
+   "end": 6.895
+  },
+  {
+   "text": "never",
+   "type": "word",
+   "start": 6.916,
+   "end": 7.339
+  },
+  {
+   "text": "came",
+   "type": "word",
+   "start": 7.376,
+   "end": 7.615
+  },
+  {
+   "text": "out.",
+   "type": "word",
+   "start": 7.636,
+   "end": 7.875
+  },
+  {
+   "text": "Edward",
+   "type": "word",
+   "start": 8.509,
+   "end": 8.923
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 8.959,
+   "end": 9.193
+  },
+  {
+   "text": "twelve,",
+   "type": "word",
+   "start": 9.214,
+   "end": 9.592
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 9.625,
+   "end": 9.859
+  },
+  {
+   "text": "about",
+   "type": "word",
+   "start": 9.88,
+   "end": 10.294
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 10.33,
+   "end": 10.564
+  },
+  {
+   "text": "be",
+   "type": "word",
+   "start": 10.585,
+   "end": 10.819
+  },
+  {
+   "text": "crowned",
+   "type": "word",
+   "start": 10.839,
+   "end": 11.254
+  },
+  {
+   "text": "king.",
+   "type": "word",
+   "start": 11.29,
+   "end": 11.524
+  },
+  {
+   "text": "His",
+   "type": "word",
+   "start": 11.929,
+   "end": 12.226
+  },
+  {
+   "text": "brother",
+   "type": "word",
+   "start": 12.252,
+   "end": 12.777
+  },
+  {
+   "text": "Richard",
+   "type": "word",
+   "start": 12.823,
+   "end": 13.348
+  },
+  {
+   "text": "was",
+   "type": "word",
+   "start": 13.394,
+   "end": 13.691
+  },
+  {
+   "text": "nine.",
+   "type": "word",
+   "start": 13.717,
+   "end": 14.014
+  },
+  {
+   "text": "Their",
+   "type": "word",
+   "start": 14.634,
+   "end": 14.893
+  },
+  {
+   "text": "uncle",
+   "type": "word",
+   "start": 14.915,
+   "end": 15.174
+  },
+  {
+   "text": "said",
+   "type": "word",
+   "start": 15.196,
+   "end": 15.455
+  },
+  {
+   "text": "they",
+   "type": "word",
+   "start": 15.477,
+   "end": 15.736
+  },
+  {
+   "text": "were",
+   "type": "word",
+   "start": 15.759,
+   "end": 16.017
+  },
+  {
+   "text": "there",
+   "type": "word",
+   "start": 16.04,
+   "end": 16.298
+  },
+  {
+   "text": "for",
+   "type": "word",
+   "start": 16.321,
+   "end": 16.58
+  },
+  {
+   "text": "their",
+   "type": "word",
+   "start": 16.602,
+   "end": 16.861
+  },
+  {
+   "text": "own",
+   "type": "word",
+   "start": 16.883,
+   "end": 17.142
+  },
+  {
+   "text": "safety.",
+   "type": "word",
+   "start": 17.164,
+   "end": 17.821
+  },
+  {
+   "text": "Weeks",
+   "type": "word",
+   "start": 18.456,
+   "end": 18.696
+  },
+  {
+   "text": "later,",
+   "type": "word",
+   "start": 18.717,
+   "end": 19.289
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 19.339,
+   "end": 19.579
+  },
+  {
+   "text": "boys",
+   "type": "word",
+   "start": 19.599,
+   "end": 19.839
+  },
+  {
+   "text": "were",
+   "type": "word",
+   "start": 19.86,
+   "end": 20.1
+  },
+  {
+   "text": "declared",
+   "type": "word",
+   "start": 20.121,
+   "end": 20.73
+  },
+  {
+   "text": "illegitimate,",
+   "type": "word",
+   "start": 20.783,
+   "end": 21.909
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 22.007,
+   "end": 22.246
+  },
+  {
+   "text": "their",
+   "type": "word",
+   "start": 22.267,
+   "end": 22.507
+  },
+  {
+   "text": "uncle",
+   "type": "word",
+   "start": 22.528,
+   "end": 22.768
+  },
+  {
+   "text": "took",
+   "type": "word",
+   "start": 22.789,
+   "end": 23.029
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 23.05,
+   "end": 23.289
+  },
+  {
+   "text": "crown",
+   "type": "word",
+   "start": 23.31,
+   "end": 23.55
+  },
+  {
+   "text": "as",
+   "type": "word",
+   "start": 23.571,
+   "end": 23.811
+  },
+  {
+   "text": "King",
+   "type": "word",
+   "start": 23.832,
+   "end": 24.072
+  },
+  {
+   "text": "Richard",
+   "type": "word",
+   "start": 24.093,
+   "end": 24.517
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 24.554,
+   "end": 24.794
+  },
+  {
+   "text": "Third.",
+   "type": "word",
+   "start": 24.815,
+   "end": 25.055
+  },
+  {
+   "text": "The",
+   "type": "word",
+   "start": 25.672,
+   "end": 25.957
+  },
+  {
+   "text": "princes",
+   "type": "word",
+   "start": 25.982,
+   "end": 26.487
+  },
+  {
+   "text": "were",
+   "type": "word",
+   "start": 26.531,
+   "end": 26.817
+  },
+  {
+   "text": "seen",
+   "type": "word",
+   "start": 26.841,
+   "end": 27.127
+  },
+  {
+   "text": "less",
+   "type": "word",
+   "start": 27.152,
+   "end": 27.437
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 27.462,
+   "end": 27.748
+  },
+  {
+   "text": "less.",
+   "type": "word",
+   "start": 27.772,
+   "end": 28.058
+  },
+  {
+   "text": "Then,",
+   "type": "word",
+   "start": 28.458,
+   "end": 28.848
+  },
+  {
+   "text": "not",
+   "type": "word",
+   "start": 28.882,
+   "end": 29.124
+  },
+  {
+   "text": "at",
+   "type": "word",
+   "start": 29.145,
+   "end": 29.386
+  },
+  {
+   "text": "all.",
+   "type": "word",
+   "start": 29.407,
+   "end": 29.649
+  },
+  {
+   "text": "Almost",
+   "type": "word",
+   "start": 30.282,
+   "end": 30.698
+  },
+  {
+   "text": "two",
+   "type": "word",
+   "start": 30.734,
+   "end": 30.969
+  },
+  {
+   "text": "hundred",
+   "type": "word",
+   "start": 30.989,
+   "end": 31.405
+  },
+  {
+   "text": "years",
+   "type": "word",
+   "start": 31.441,
+   "end": 31.676
+  },
+  {
+   "text": "later,",
+   "type": "word",
+   "start": 31.696,
+   "end": 32.256
+  },
+  {
+   "text": "workmen",
+   "type": "word",
+   "start": 32.305,
+   "end": 32.721
+  },
+  {
+   "text": "found",
+   "type": "word",
+   "start": 32.757,
+   "end": 32.992
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 33.012,
+   "end": 33.247
+  },
+  {
+   "text": "bones",
+   "type": "word",
+   "start": 33.268,
+   "end": 33.683
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 33.719,
+   "end": 33.954
+  },
+  {
+   "text": "two",
+   "type": "word",
+   "start": 33.975,
+   "end": 34.21
+  },
+  {
+   "text": "children",
+   "type": "word",
+   "start": 34.23,
+   "end": 34.646
+  },
+  {
+   "text": "buried",
+   "type": "word",
+   "start": 34.682,
+   "end": 35.097
+  },
+  {
+   "text": "beneath",
+   "type": "word",
+   "start": 35.134,
+   "end": 35.549
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 35.585,
+   "end": 35.82
+  },
+  {
+   "text": "staircase",
+   "type": "word",
+   "start": 35.841,
+   "end": 36.256
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 36.292,
+   "end": 36.527
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 36.548,
+   "end": 36.783
+  },
+  {
+   "text": "Tower.",
+   "type": "word",
+   "start": 36.803,
+   "end": 37.219
+  },
+  {
+   "text": "Those",
+   "type": "word",
+   "start": 37.86,
+   "end": 38.149
+  },
+  {
+   "text": "bones",
+   "type": "word",
+   "start": 38.174,
+   "end": 38.686
+  },
+  {
+   "text": "have",
+   "type": "word",
+   "start": 38.73,
+   "end": 39.019
+  },
+  {
+   "text": "never",
+   "type": "word",
+   "start": 39.044,
+   "end": 39.555
+  },
+  {
+   "text": "been",
+   "type": "word",
+   "start": 39.6,
+   "end": 39.889
+  },
+  {
+   "text": "DNA",
+   "type": "word",
+   "start": 39.914,
+   "end": 40.203
+  },
+  {
+   "text": "tested.",
+   "type": "word",
+   "start": 40.228,
+   "end": 40.739
+  },
+  {
+   "text": "So",
+   "type": "word",
+   "start": 41.42,
+   "end": 41.617
+  },
+  {
+   "text": "what",
+   "type": "word",
+   "start": 41.634,
+   "end": 41.83
+  },
+  {
+   "text": "really",
+   "type": "word",
+   "start": 41.847,
+   "end": 42.195
+  },
+  {
+   "text": "happened",
+   "type": "word",
+   "start": 42.226,
+   "end": 42.725
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 42.768,
+   "end": 42.965
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 42.982,
+   "end": 43.178
+  },
+  {
+   "text": "princes",
+   "type": "word",
+   "start": 43.195,
+   "end": 43.543
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 43.574,
+   "end": 43.77
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 43.787,
+   "end": 43.984
+  },
+  {
+   "text": "Tower?",
+   "type": "word",
+   "start": 44.001,
+   "end": 44.349
+  }
+ ]
+}
