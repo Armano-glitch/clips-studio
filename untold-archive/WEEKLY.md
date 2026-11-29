@@ -90,6 +90,22 @@ For each video:
 
 Check `posts_get` shows both targets `NOT_STARTED` with the right time.
 
+**If the WoopSocial connector tools (`mcp__WoopSocial__*`) are not available**, use
+the REST client in this repo instead. It needs a WoopSocial API key saved as a
+network secret for `api.woopsocial.com` on the environment (the proxy adds it to
+each request, so pass a dummy key):
+
+    cd /path/to/clips-studio && python3 -c "
+    import sys; sys.path.insert(0, '.')
+    from pathlib import Path
+    from publish.woopsocial import WoopSocialClient
+    c = WoopSocialClient('dummy')
+    mid = c.upload_media(Path('untold-archive/videos/NNN-slug/slug.mp4'), '199956789578432512')
+    print(c.create_post({...same body as posts_create, with this mediaId...}))"
+
+If there is no connector and no key, build the videos anyway, commit them, and say
+in the report that scheduling was blocked and why.
+
 ## 6. Record and report
 
 - Add the 7 rows (file, date, story, post ID) to `SCHEDULE.md`.

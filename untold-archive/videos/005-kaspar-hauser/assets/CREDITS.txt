@@ -1,0 +1,4 @@
+img01.jpg: File:Arrival of Kaspar Hauser in Nuremberg.jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Arrival_of_Kaspar_Hauser_in_Nuremberg.jpg
+img02.jpg: File:Geleitbrief.jpg | Kaspar Hauser (?) | Public domain | https://commons.wikimedia.org/wiki/File:Geleitbrief.jpg
+img03.jpg: File:Hauser 2ndKreul portrait.jpg | Johann Lorenz Kreul | Public domain | https://commons.wikimedia.org/wiki/File:Hauser_2ndKreul_portrait.jpg
+img05.jpg: File:Kaspar Hauser (BM 1999,0627.35).jpg | unknown | Public domain | https://commons.wikimedia.org/wiki/File:Kaspar_Hauser_(BM_1999,0627.35).jpg
