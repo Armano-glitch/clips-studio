@@ -1,0 +1,7 @@
+img01.jpg: File:F34r.jpg | unknown | Public domain | https://commons.wikimedia.org/wiki/File:F34r.jpg
+img02.jpg: File:68r.jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:68r.jpg
+img03.jpg: File:DroseraVoynichManuscriptF56r.jpg | unknown | Public domain | https://commons.wikimedia.org/wiki/File:DroseraVoynichManuscriptF56r.jpg
+img04.jpg: File:Voynich Manuscript (1).jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(1).jpg
+img05.jpg: File:Voynich Manuscript (10).jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(10).jpg
+img07.jpg: File:Voynich Manuscript (121).jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(121).jpg
+img08.jpg: File:Voynich Manuscript (3).jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Voynich_Manuscript_(3).jpg

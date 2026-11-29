@@ -1,0 +1,77 @@
+{
+ "audio": "voice.wav",
+ "words": "words.json",
+ "label": "Untold Archive \u00b7 File 008",
+ "output": "franklin.mp4",
+ "ambience": true,
+ "segments": [
+  {
+   "image": "assets/img02.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "start": 0.0,
+   "end": 10.807
+  },
+  {
+   "image": "assets/img04.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 10.807,
+   "end": 14.884
+  },
+  {
+   "image": "assets/img02.jpg",
+   "mode": "fit",
+   "zoom": "out",
+   "start": 14.884,
+   "end": 19.784
+  },
+  {
+   "image": "assets/img05.png",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 19.784,
+   "end": 24.608
+  },
+  {
+   "image": "assets/img01.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 24.608,
+   "end": 31.535
+  },
+  {
+   "image": "assets/img06.jpeg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 31.535,
+   "end": 34.076
+  },
+  {
+   "image": "assets/img01.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "start": 34.076,
+   "end": 41.971
+  },
+  {
+   "image": "assets/img06.jpeg",
+   "mode": "cover",
+   "zoom": "out",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "start": 41.971,
+   "end": 46.076
+  }
+ ]
+}

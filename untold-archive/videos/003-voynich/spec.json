@@ -1,0 +1,88 @@
+{
+ "audio": "voice.wav",
+ "words": "words.json",
+ "label": "Untold Archive \u00b7 File 003",
+ "output": "voynich.mp4",
+ "ambience": true,
+ "segments": [
+  {
+   "image": "assets/img01.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "start": 0.0,
+   "end": 5.922
+  },
+  {
+   "image": "assets/img04.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 5.922,
+   "end": 8.697
+  },
+  {
+   "image": "assets/img03.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.4,
+    0.15
+   ],
+   "start": 8.697,
+   "end": 14.779
+  },
+  {
+   "image": "assets/img05.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 14.779,
+   "end": 18.792
+  },
+  {
+   "image": "assets/img07.jpg",
+   "mode": "fit",
+   "zoom": "out",
+   "start": 18.792,
+   "end": 24.56
+  },
+  {
+   "image": "assets/img08.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 24.56,
+   "end": 29.426
+  },
+  {
+   "image": "assets/img02.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 29.426,
+   "end": 36.091
+  },
+  {
+   "image": "assets/img01.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "start": 36.091,
+   "end": 41.781
+  },
+  {
+   "image": "assets/img03.jpg",
+   "mode": "cover",
+   "zoom": "out",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "start": 41.781,
+   "end": 44.393
+  }
+ ]
+}

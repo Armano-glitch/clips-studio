@@ -6,45 +6,41 @@
  "paragraphs": [
   {
    "text": "In 1845, two of the most advanced ships in the world sailed into the Arctic... with one hundred and twenty-nine men on board.",
-   "image": "assets/img01.jpg",
+   "image": "assets/img02.jpg",
    "mode": "cover",
    "zoom": "in",
    "focus": [
-    0.5,
+    0.45,
     0.5
    ]
   },
   {
    "text": "Sir John Franklin was searching for the Northwest Passage.",
-   "image": "assets/img03.jpg",
+   "image": "assets/img04.jpg",
    "mode": "fit",
    "zoom": "in"
   },
   {
    "text": "Whalers spotted the ships that summer. Then... nothing.",
    "image": "assets/img02.jpg",
-   "mode": "cover",
-   "zoom": "out",
-   "focus": [
-    0.5,
-    0.5
-   ]
+   "mode": "fit",
+   "zoom": "out"
   },
   {
    "text": "Years later, searchers found a note, hidden under a pile of stones.",
-   "image": "assets/img05.jpg",
+   "image": "assets/img05.png",
    "mode": "fit",
    "zoom": "in"
   },
   {
    "text": "Franklin was dead. The ships were trapped in ice. And the survivors were walking south.",
-   "image": "assets/img04.jpg",
+   "image": "assets/img01.jpg",
    "mode": "fit",
    "zoom": "in"
   },
   {
    "text": "Not one of them made it home.",
-   "image": "assets/img06.jpg",
+   "image": "assets/img06.jpeg",
    "mode": "fit",
    "zoom": "in"
   },
@@ -54,17 +50,17 @@
    "mode": "cover",
    "zoom": "in",
    "focus": [
-    0.5,
-    0.6
+    0.4,
+    0.5
    ]
   },
   {
    "text": "What really destroyed the Franklin expedition?",
-   "image": "assets/img02.jpg",
+   "image": "assets/img06.jpeg",
    "mode": "cover",
    "zoom": "out",
    "focus": [
-    0.5,
+    0.6,
     0.5
    ]
   }

@@ -64,12 +64,12 @@
   },
   {
    "text": "Five hundred years later, no one knows for sure.",
-   "image": "assets/img01.jpg",
+   "image": "assets/img02.jpg",
    "mode": "cover",
    "zoom": "out",
    "focus": [
-    0.25,
-    0.5
+    0.5,
+    0.3
    ]
   }
  ],

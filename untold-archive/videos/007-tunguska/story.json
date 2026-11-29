@@ -6,7 +6,7 @@
  "paragraphs": [
   {
    "text": "On the morning of June 30th, 1908, something exploded over Siberia.",
-   "image": "assets/img04.jpg",
+   "image": "assets/img02.jpg",
    "mode": "cover",
    "zoom": "in",
    "focus": [
@@ -16,13 +16,9 @@
   },
   {
    "text": "The blast flattened around eighty million trees, across more than two thousand square kilometres.",
-   "image": "assets/img01.jpg",
-   "mode": "cover",
-   "zoom": "in",
-   "focus": [
-    0.5,
-    0.5
-   ]
+   "image": "assets/img02.jpg",
+   "mode": "fit",
+   "zoom": "out"
   },
   {
    "text": "A man sixty kilometres away was thrown from his chair. Windows shattered even further away.",
@@ -32,33 +28,37 @@
   },
   {
    "text": "It was hundreds of times more powerful than the bomb dropped on Hiroshima.",
-   "image": "assets/img02.jpg",
+   "image": "assets/img01.jpg",
    "mode": "cover",
-   "zoom": "out",
+   "zoom": "in",
    "focus": [
     0.5,
-    0.5
+    0.6
    ]
   },
   {
    "text": "But when scientists finally reached the site, almost twenty years later... there was no crater.",
-   "image": "assets/img05.jpg",
+   "image": "assets/img01.jpg",
    "mode": "fit",
    "zoom": "in"
   },
   {
    "text": "Most scientists believe a space rock exploded in the air. But no large piece of it has ever been found.",
-   "image": "assets/img06.jpg",
-   "mode": "fit",
-   "zoom": "in"
+   "image": "assets/img02.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.25,
+    0.5
+   ]
   },
   {
    "text": "So what really hit Tunguska?",
-   "image": "assets/img01.jpg",
+   "image": "assets/img02.jpg",
    "mode": "cover",
    "zoom": "out",
    "focus": [
-    0.5,
+    0.6,
     0.5
    ]
   }

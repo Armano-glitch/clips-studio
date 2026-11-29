@@ -1,0 +1,74 @@
+{
+ "audio": "voice.wav",
+ "words": "words.json",
+ "label": "Untold Archive \u00b7 File 007",
+ "output": "tunguska.mp4",
+ "ambience": true,
+ "segments": [
+  {
+   "image": "assets/img02.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "start": 0.0,
+   "end": 6.555
+  },
+  {
+   "image": "assets/img02.jpg",
+   "mode": "fit",
+   "zoom": "out",
+   "start": 6.555,
+   "end": 13.064
+  },
+  {
+   "image": "assets/img03.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 13.064,
+   "end": 20.219
+  },
+  {
+   "image": "assets/img01.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "start": 20.219,
+   "end": 25.554
+  },
+  {
+   "image": "assets/img01.jpg",
+   "mode": "fit",
+   "zoom": "in",
+   "start": 25.554,
+   "end": 32.112
+  },
+  {
+   "image": "assets/img02.jpg",
+   "mode": "cover",
+   "zoom": "in",
+   "focus": [
+    0.25,
+    0.5
+   ],
+   "start": 32.112,
+   "end": 39.694
+  },
+  {
+   "image": "assets/img02.jpg",
+   "mode": "cover",
+   "zoom": "out",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "start": 39.694,
+   "end": 43.053
+  }
+ ]
+}

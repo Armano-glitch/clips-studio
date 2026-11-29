@@ -1,0 +1,628 @@
+{
+ "words": [
+  {
+   "text": "This",
+   "type": "word",
+   "start": 0.298,
+   "end": 0.545
+  },
+  {
+   "text": "book",
+   "type": "word",
+   "start": 0.567,
+   "end": 0.814
+  },
+  {
+   "text": "is",
+   "type": "word",
+   "start": 0.835,
+   "end": 1.082
+  },
+  {
+   "text": "around",
+   "type": "word",
+   "start": 1.103,
+   "end": 1.54
+  },
+  {
+   "text": "six",
+   "type": "word",
+   "start": 1.578,
+   "end": 1.825
+  },
+  {
+   "text": "hundred",
+   "type": "word",
+   "start": 1.846,
+   "end": 2.283
+  },
+  {
+   "text": "years",
+   "type": "word",
+   "start": 2.321,
+   "end": 2.568
+  },
+  {
+   "text": "old...",
+   "type": "word",
+   "start": 2.589,
+   "end": 2.988
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 3.408,
+   "end": 3.636
+  },
+  {
+   "text": "no",
+   "type": "word",
+   "start": 3.656,
+   "end": 3.884
+  },
+  {
+   "text": "one",
+   "type": "word",
+   "start": 3.903,
+   "end": 4.306
+  },
+  {
+   "text": "on",
+   "type": "word",
+   "start": 4.341,
+   "end": 4.569
+  },
+  {
+   "text": "Earth",
+   "type": "word",
+   "start": 4.589,
+   "end": 4.817
+  },
+  {
+   "text": "can",
+   "type": "word",
+   "start": 4.837,
+   "end": 5.064
+  },
+  {
+   "text": "read",
+   "type": "word",
+   "start": 5.084,
+   "end": 5.312
+  },
+  {
+   "text": "it.",
+   "type": "word",
+   "start": 5.332,
+   "end": 5.56
+  },
+  {
+   "text": "It's",
+   "type": "word",
+   "start": 6.191,
+   "end": 6.439
+  },
+  {
+   "text": "called",
+   "type": "word",
+   "start": 6.46,
+   "end": 6.897
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 6.935,
+   "end": 7.183
+  },
+  {
+   "text": "Voynich",
+   "type": "word",
+   "start": 7.204,
+   "end": 7.642
+  },
+  {
+   "text": "manuscript.",
+   "type": "word",
+   "start": 7.68,
+   "end": 8.307
+  },
+  {
+   "text": "About",
+   "type": "word",
+   "start": 8.947,
+   "end": 9.374
+  },
+  {
+   "text": "two",
+   "type": "word",
+   "start": 9.411,
+   "end": 9.653
+  },
+  {
+   "text": "hundred",
+   "type": "word",
+   "start": 9.674,
+   "end": 10.101
+  },
+  {
+   "text": "and",
+   "type": "word",
+   "start": 10.138,
+   "end": 10.38
+  },
+  {
+   "text": "forty",
+   "type": "word",
+   "start": 10.4,
+   "end": 10.828
+  },
+  {
+   "text": "pages,",
+   "type": "word",
+   "start": 10.865,
+   "end": 11.44
+  },
+  {
+   "text": "written",
+   "type": "word",
+   "start": 11.49,
+   "end": 11.918
+  },
+  {
+   "text": "in",
+   "type": "word",
+   "start": 11.955,
+   "end": 12.196
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 12.217,
+   "end": 12.459
+  },
+  {
+   "text": "script",
+   "type": "word",
+   "start": 12.479,
+   "end": 12.721
+  },
+  {
+   "text": "that",
+   "type": "word",
+   "start": 12.742,
+   "end": 12.983
+  },
+  {
+   "text": "matches",
+   "type": "word",
+   "start": 13.004,
+   "end": 13.431
+  },
+  {
+   "text": "no",
+   "type": "word",
+   "start": 13.469,
+   "end": 13.71
+  },
+  {
+   "text": "known",
+   "type": "word",
+   "start": 13.731,
+   "end": 13.972
+  },
+  {
+   "text": "language.",
+   "type": "word",
+   "start": 13.993,
+   "end": 14.42
+  },
+  {
+   "text": "It's",
+   "type": "word",
+   "start": 15.032,
+   "end": 15.282
+  },
+  {
+   "text": "full",
+   "type": "word",
+   "start": 15.304,
+   "end": 15.554
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 15.576,
+   "end": 15.826
+  },
+  {
+   "text": "drawings",
+   "type": "word",
+   "start": 15.848,
+   "end": 16.291
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 16.329,
+   "end": 16.58
+  },
+  {
+   "text": "plants",
+   "type": "word",
+   "start": 16.601,
+   "end": 16.852
+  },
+  {
+   "text": "that",
+   "type": "word",
+   "start": 16.874,
+   "end": 17.124
+  },
+  {
+   "text": "don't",
+   "type": "word",
+   "start": 17.146,
+   "end": 17.396
+  },
+  {
+   "text": "seem",
+   "type": "word",
+   "start": 17.418,
+   "end": 17.668
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 17.69,
+   "end": 17.94
+  },
+  {
+   "text": "exist.",
+   "type": "word",
+   "start": 17.962,
+   "end": 18.405
+  },
+  {
+   "text": "Strange",
+   "type": "word",
+   "start": 19.044,
+   "end": 19.497
+  },
+  {
+   "text": "star",
+   "type": "word",
+   "start": 19.536,
+   "end": 19.989
+  },
+  {
+   "text": "charts.",
+   "type": "word",
+   "start": 20.029,
+   "end": 20.482
+  },
+  {
+   "text": "And",
+   "type": "word",
+   "start": 20.916,
+   "end": 21.158
+  },
+  {
+   "text": "pools",
+   "type": "word",
+   "start": 21.18,
+   "end": 21.422
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 21.443,
+   "end": 21.686
+  },
+  {
+   "text": "bathing",
+   "type": "word",
+   "start": 21.707,
+   "end": 22.136
+  },
+  {
+   "text": "figures",
+   "type": "word",
+   "start": 22.173,
+   "end": 22.788
+  },
+  {
+   "text": "connected",
+   "type": "word",
+   "start": 22.842,
+   "end": 23.457
+  },
+  {
+   "text": "by",
+   "type": "word",
+   "start": 23.511,
+   "end": 23.753
+  },
+  {
+   "text": "tubes.",
+   "type": "word",
+   "start": 23.774,
+   "end": 24.203
+  },
+  {
+   "text": "Scientists",
+   "type": "word",
+   "start": 24.832,
+   "end": 25.307
+  },
+  {
+   "text": "have",
+   "type": "word",
+   "start": 25.349,
+   "end": 25.618
+  },
+  {
+   "text": "dated",
+   "type": "word",
+   "start": 25.641,
+   "end": 26.117
+  },
+  {
+   "text": "its",
+   "type": "word",
+   "start": 26.158,
+   "end": 26.427
+  },
+  {
+   "text": "pages",
+   "type": "word",
+   "start": 26.45,
+   "end": 26.926
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 26.967,
+   "end": 27.236
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 27.259,
+   "end": 27.528
+  },
+  {
+   "text": "early",
+   "type": "word",
+   "start": 27.552,
+   "end": 28.027
+  },
+  {
+   "text": "fourteen",
+   "type": "word",
+   "start": 28.069,
+   "end": 28.544
+  },
+  {
+   "text": "hundreds.",
+   "type": "word",
+   "start": 28.586,
+   "end": 29.061
+  },
+  {
+   "text": "Some",
+   "type": "word",
+   "start": 29.699,
+   "end": 29.911
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 29.929,
+   "end": 30.141
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 30.16,
+   "end": 30.371
+  },
+  {
+   "text": "best",
+   "type": "word",
+   "start": 30.39,
+   "end": 30.602
+  },
+  {
+   "text": "codebreakers",
+   "type": "word",
+   "start": 30.62,
+   "end": 31.321
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 31.382,
+   "end": 31.594
+  },
+  {
+   "text": "the",
+   "type": "word",
+   "start": 31.612,
+   "end": 31.824
+  },
+  {
+   "text": "twentieth",
+   "type": "word",
+   "start": 31.843,
+   "end": 32.217
+  },
+  {
+   "text": "century",
+   "type": "word",
+   "start": 32.25,
+   "end": 32.788
+  },
+  {
+   "text": "tried",
+   "type": "word",
+   "start": 32.835,
+   "end": 33.047
+  },
+  {
+   "text": "to",
+   "type": "word",
+   "start": 33.065,
+   "end": 33.277
+  },
+  {
+   "text": "crack",
+   "type": "word",
+   "start": 33.295,
+   "end": 33.507
+  },
+  {
+   "text": "it.",
+   "type": "word",
+   "start": 33.526,
+   "end": 33.738
+  },
+  {
+   "text": "Every",
+   "type": "word",
+   "start": 34.105,
+   "end": 34.573
+  },
+  {
+   "text": "one",
+   "type": "word",
+   "start": 34.614,
+   "end": 34.941
+  },
+  {
+   "text": "of",
+   "type": "word",
+   "start": 34.969,
+   "end": 35.154
+  },
+  {
+   "text": "them",
+   "type": "word",
+   "start": 35.17,
+   "end": 35.355
+  },
+  {
+   "text": "failed.",
+   "type": "word",
+   "start": 35.371,
+   "end": 35.697
+  },
+  {
+   "text": "Is",
+   "type": "word",
+   "start": 36.346,
+   "end": 36.598
+  },
+  {
+   "text": "it",
+   "type": "word",
+   "start": 36.62,
+   "end": 36.873
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 36.895,
+   "end": 37.147
+  },
+  {
+   "text": "lost",
+   "type": "word",
+   "start": 37.169,
+   "end": 37.422
+  },
+  {
+   "text": "language?",
+   "type": "word",
+   "start": 37.444,
+   "end": 37.89
+  },
+  {
+   "text": "A",
+   "type": "word",
+   "start": 38.322,
+   "end": 38.597
+  },
+  {
+   "text": "secret",
+   "type": "word",
+   "start": 38.621,
+   "end": 39.107
+  },
+  {
+   "text": "code?",
+   "type": "word",
+   "start": 39.149,
+   "end": 39.424
+  },
+  {
+   "text": "Or",
+   "type": "word",
+   "start": 39.822,
+   "end": 40.057
+  },
+  {
+   "text": "an",
+   "type": "word",
+   "start": 40.078,
+   "end": 40.313
+  },
+  {
+   "text": "elaborate",
+   "type": "word",
+   "start": 40.334,
+   "end": 41.112
+  },
+  {
+   "text": "hoax?",
+   "type": "word",
+   "start": 41.18,
+   "end": 41.416
+  },
+  {
+   "text": "What",
+   "type": "word",
+   "start": 42.041,
+   "end": 42.226
+  },
+  {
+   "text": "do",
+   "type": "word",
+   "start": 42.242,
+   "end": 42.427
+  },
+  {
+   "text": "you",
+   "type": "word",
+   "start": 42.443,
+   "end": 42.628
+  },
+  {
+   "text": "think",
+   "type": "word",
+   "start": 42.644,
+   "end": 42.828
+  },
+  {
+   "text": "it",
+   "type": "word",
+   "start": 42.845,
+   "end": 43.029
+  },
+  {
+   "text": "says?",
+   "type": "word",
+   "start": 43.045,
+   "end": 43.23
+  }
+ ]
+}
