@@ -52,3 +52,8 @@ In `branding/`:
 - TikTok and YouTube: automatic, through WoopSocial's free plan (2 accounts).
 - Instagram and Facebook: on hold for now.
 - Every post carries the platform's AI-generated content label.
+
+## Schedule
+
+- Time zone: UK (GMT/BST).
+- Default posting time: 08:00 UK time.
