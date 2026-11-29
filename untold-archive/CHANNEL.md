@@ -6,7 +6,7 @@ Faceless short-form channel: dark history and unsolved mysteries, 1 Short a day.
 
 | Platform | Name | Handle | Link |
 |---|---|---|---|
-| TikTok | Untold Archive | @dailyuntoldarchive | https://www.tiktok.com/@dailyuntoldarchive |
+| TikTok | Untold Archive | @untoldarchivehq | https://www.tiktok.com/@untoldarchivehq |
 | YouTube | Untold Archive | @dailyuntoldarchive | https://www.youtube.com/@dailyuntoldarchive |
 | Instagram | On hold | | |
 
