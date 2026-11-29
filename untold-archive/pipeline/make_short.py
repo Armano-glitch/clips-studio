@@ -16,6 +16,7 @@ The spec (JSON) lists:
                    focus: [x, y] 0-1, where a cover crop centres, default [0.5, 0.5]
     ambience     optional, true adds a quiet low ocean drone under the voice
 
+Voice: ElevenLabs, or the free Kokoro script tts_kokoro.py in this folder.
 Needs ffmpeg (with libass) and Pillow. Fonts: Inter.
 """
 
